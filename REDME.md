@@ -1,6 +1,3 @@
-یقیناً، یہ رہا صاف، پروفیشنل اور درست ٹیکسٹ، جسے آپ Notion میں Copy-Paste کر سکتے ہیں:
-
-```markdown
 # 📚 Learning Journey
 
 ## About Me
